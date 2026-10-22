@@ -30,6 +30,11 @@ class stack:
             while temp:
                 print(temp.data)
                 temp=temp.next
+    def reverse(self):
+        temp=self.top()
+        while temp:
+            s.push(Node(temp.data))
+            temp=temp.next
 s=stack()
 s.push(Node(10))
 s.push(Node(20))
